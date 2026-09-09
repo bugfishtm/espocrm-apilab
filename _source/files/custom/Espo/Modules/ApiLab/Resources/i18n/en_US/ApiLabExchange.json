@@ -1,0 +1,65 @@
+{
+    "fields": {
+        "name": "Name",
+        "apiConversation": "Conversation",
+        "apiRequest": "Request",
+        "sequence": "Sequence",
+        "engine": "Engine",
+        "protocol": "Protocol",
+        "method": "Method",
+        "url": "URL",
+        "requestHeaders": "Request headers",
+        "requestBody": "Request body",
+        "requestSize": "Request size",
+        "statusCode": "Status",
+        "statusText": "Status text",
+        "ok": "Succeeded",
+        "responseHeaders": "Response headers",
+        "responseBody": "Response body",
+        "responseEncoding": "Body encoding",
+        "responseTruncated": "Truncated",
+        "responseSize": "Response size",
+        "contentType": "Content type",
+        "durationMs": "Duration (ms)",
+        "timings": "Timings",
+        "redirectChain": "Redirect chain",
+        "cookies": "Cookies",
+        "verboseLog": "Transport log",
+        "errorMessage": "Error",
+        "assertionResult": "Assertion results",
+        "assertionsPassed": "Assertions passed",
+        "assertionsFailed": "Assertions failed",
+        "extractedVariables": "Extracted variables",
+        "curlCommand": "curl command",
+        "isMonitorRun": "Monitor run",
+        "executedAt": "Executed at",
+        "createdAt": "Created at",
+        "createdBy": "Executed by"
+    },
+    "links": {
+        "apiConversation": "Conversation",
+        "apiRequest": "Request"
+    },
+    "options": {
+        "engine": {
+            "php": "PHP (server)",
+            "javascript": "JavaScript (browser)"
+        },
+        "protocol": {
+            "http": "HTTP",
+            "websocket": "WebSocket",
+            "sse": "Server-sent events"
+        },
+        "responseEncoding": {
+            "text": "Text",
+            "base64": "Base64"
+        }
+    },
+    "tooltips": {
+        "verboseLog": "The libcurl transport log, captured when \"verbose\" is on for the request. Shows the TLS handshake, the negotiated protocol and the raw header exchange.",
+        "curlCommand": "The request as it was actually sent, after interpolation and signing. Credentials are masked in the stored copy."
+    },
+    "labels": {
+        "Create ApiLabExchange": "Create Exchange"
+    }
+}

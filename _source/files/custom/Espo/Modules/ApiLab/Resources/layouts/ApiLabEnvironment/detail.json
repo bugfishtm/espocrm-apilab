@@ -1,0 +1,24 @@
+[
+    {
+        "label": "Environment",
+        "rows": [
+            [{"name": "name"}, {"name": "isDefault"}],
+            [{"name": "description", "fullWidth": true}],
+            [{"name": "order"}, false]
+        ]
+    },
+    {
+        "label": "Variables",
+        "rows": [
+            [{"name": "variables", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Token cache",
+        "rows": [
+            [{"name": "tokenCache", "fullWidth": true}],
+            [{"name": "createdAt"}, {"name": "createdBy"}],
+            [{"name": "modifiedAt"}, {"name": "modifiedBy"}]
+        ]
+    }
+]

@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "name": "Name",
+        "description": "Description",
+        "variables": "Variables",
+        "isDefault": "Default",
+        "tokenCache": "Token cache",
+        "order": "Order",
+        "createdAt": "Created at",
+        "modifiedAt": "Modified at",
+        "createdBy": "Created by",
+        "modifiedBy": "Modified by"
+    },
+    "tooltips": {
+        "variables": "JSON list of {key, value, enabled, secret, description}. Values marked secret are masked in stored conversations.",
+        "isDefault": "Preselected when the workbench opens, and used by the monitor.",
+        "tokenCache": "OAuth 2.0 tokens obtained for this environment, keyed by token URL and client."
+    },
+    "labels": {
+        "Create ApiLabEnvironment": "Create Environment"
+    }
+}

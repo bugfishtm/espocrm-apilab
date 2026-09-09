@@ -1,0 +1,6 @@
+[
+    {"name": "name", "link": true, "width": 30},
+    {"name": "description"},
+    {"name": "isDefault", "width": 10},
+    {"name": "modifiedAt", "width": 14}
+]

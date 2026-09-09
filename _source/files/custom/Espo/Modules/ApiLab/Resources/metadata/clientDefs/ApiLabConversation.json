@@ -1,0 +1,20 @@
+{
+    "controller": "controllers/record",
+    "iconClass": "fas fa-comments",
+    "color": "#63b784",
+    "menu": {
+        "detail": {
+            "dropdown": [
+                {
+                    "label": "Open in Workbench",
+                    "name": "openInLab",
+                    "action": "openInLab",
+                    "acl": "read"
+                }
+            ]
+        }
+    },
+    "views": {
+        "detail": "api-lab:views/detail-open-in-lab"
+    }
+}

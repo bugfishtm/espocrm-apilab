@@ -1,0 +1,34 @@
+[
+    {
+        "label": "Collection",
+        "rows": [
+            [{"name": "name"}, {"name": "order"}],
+            [{"name": "baseUrl", "fullWidth": true}],
+            [{"name": "description", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Defaults",
+        "rows": [
+            [{"name": "headers", "fullWidth": true}],
+            [{"name": "params", "fullWidth": true}],
+            [{"name": "variables", "fullWidth": true}],
+            [{"name": "settings", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Authorisation",
+        "rows": [
+            [{"name": "authType"}, false],
+            [{"name": "auth", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Notes",
+        "rows": [
+            [{"name": "docs", "fullWidth": true}],
+            [{"name": "createdAt"}, {"name": "createdBy"}],
+            [{"name": "modifiedAt"}, {"name": "modifiedBy"}]
+        ]
+    }
+]

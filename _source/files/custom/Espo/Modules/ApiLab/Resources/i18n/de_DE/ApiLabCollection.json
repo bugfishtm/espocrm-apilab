@@ -1,0 +1,50 @@
+{
+    "fields": {
+        "name": "Name",
+        "description": "Beschreibung",
+        "baseUrl": "Basis-URL",
+        "headers": "Standard-Header",
+        "params": "Standard-Query-Parameter",
+        "authType": "Auth-Typ",
+        "auth": "Auth-Konfiguration",
+        "settings": "Standard-Transport-Einstellungen",
+        "variables": "Sammlungsvariablen",
+        "docs": "Dokumentation",
+        "order": "Reihenfolge",
+        "createdAt": "Erstellt am",
+        "modifiedAt": "Geändert am",
+        "createdBy": "Erstellt von",
+        "modifiedBy": "Geändert von"
+    },
+    "links": {
+        "requests": "Anfragen",
+        "conversations": "Verläufe"
+    },
+    "tooltips": {
+        "baseUrl": "Wird jeder nicht absoluten Anfrage-URL dieser Sammlung vorangestellt.",
+        "headers": "Wird mit jeder Anfrage der Sammlung gesendet. Ein gleichnamiger Anfrage-Header gewinnt.",
+        "auth": "Wird von Anfragen mit dem Auth-Typ \"Von Sammlung erben\" verwendet.",
+        "variables": "Variablen mit der niedrigsten Priorität. Gleichnamige Umgebungs- oder Anfragevariablen überschreiben sie.",
+        "settings": "Transport-Standardwerte der Sammlung. Anfrage-Einstellungen überschreiben sie."
+    },
+    "options": {
+        "authType": {
+            "none": "Keine Auth",
+            "basic": "Basic",
+            "bearer": "Bearer-Token",
+            "apiKey": "API-Schlüssel",
+            "customHeader": "Eigener Header",
+            "jwtBearer": "JWT-Bearer",
+            "oauth1": "OAuth 1.0a",
+            "oauth2": "OAuth 2.0",
+            "awsSigV4": "AWS Signature v4",
+            "digest": "Digest (nur PHP-Engine)",
+            "ntlm": "NTLM (nur PHP-Engine)",
+            "espoApiKey": "EspoCRM-API-Schlüssel",
+            "espoHmac": "EspoCRM-HMAC"
+        }
+    },
+    "labels": {
+        "Create ApiLabCollection": "Sammlung erstellen"
+    }
+}

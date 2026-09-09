@@ -1,0 +1,8 @@
+[
+    {
+        "rows": [
+            [{"name": "name"}, {"name": "isPinned"}],
+            [{"name": "apiRequest"}, {"name": "exchangeCount"}]
+        ]
+    }
+]

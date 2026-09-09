@@ -1,0 +1,50 @@
+{
+    "fields": {
+        "name": "Name",
+        "description": "Description",
+        "baseUrl": "Base URL",
+        "headers": "Default headers",
+        "params": "Default query parameters",
+        "authType": "Auth type",
+        "auth": "Auth configuration",
+        "settings": "Default transport settings",
+        "variables": "Collection variables",
+        "docs": "Documentation",
+        "order": "Order",
+        "createdAt": "Created at",
+        "modifiedAt": "Modified at",
+        "createdBy": "Created by",
+        "modifiedBy": "Modified by"
+    },
+    "links": {
+        "requests": "Requests",
+        "conversations": "Conversations"
+    },
+    "tooltips": {
+        "baseUrl": "Prefixed to any request URL in this collection that is not already absolute.",
+        "headers": "Sent with every request in the collection. A request header with the same name wins.",
+        "auth": "Used by requests whose auth type is \"Inherit from collection\".",
+        "variables": "Lowest-priority variables. An environment or a request variable of the same name overrides them.",
+        "settings": "Transport defaults for the collection. Request settings override them."
+    },
+    "options": {
+        "authType": {
+            "none": "No auth",
+            "basic": "Basic",
+            "bearer": "Bearer token",
+            "apiKey": "API key",
+            "customHeader": "Custom header",
+            "jwtBearer": "JWT bearer",
+            "oauth1": "OAuth 1.0a",
+            "oauth2": "OAuth 2.0",
+            "awsSigV4": "AWS Signature v4",
+            "digest": "Digest (PHP engine only)",
+            "ntlm": "NTLM (PHP engine only)",
+            "espoApiKey": "EspoCRM API key",
+            "espoHmac": "EspoCRM HMAC"
+        }
+    },
+    "labels": {
+        "Create ApiLabCollection": "Create Collection"
+    }
+}

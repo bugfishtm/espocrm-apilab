@@ -1,0 +1,51 @@
+[
+    {
+        "label": "Exchange",
+        "rows": [
+            [{"name": "name"}, {"name": "sequence"}],
+            [{"name": "apiConversation"}, {"name": "apiRequest"}],
+            [{"name": "engine"}, {"name": "protocol"}],
+            [{"name": "executedAt"}, {"name": "createdBy"}]
+        ]
+    },
+    {
+        "label": "Request",
+        "rows": [
+            [{"name": "method"}, {"name": "requestSize"}],
+            [{"name": "url", "fullWidth": true}],
+            [{"name": "requestHeaders", "fullWidth": true}],
+            [{"name": "requestBody", "fullWidth": true}],
+            [{"name": "curlCommand", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Response",
+        "rows": [
+            [{"name": "statusCode"}, {"name": "statusText"}],
+            [{"name": "ok"}, {"name": "durationMs"}],
+            [{"name": "contentType"}, {"name": "responseSize"}],
+            [{"name": "responseEncoding"}, {"name": "responseTruncated"}],
+            [{"name": "responseHeaders", "fullWidth": true}],
+            [{"name": "responseBody", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Diagnostics",
+        "rows": [
+            [{"name": "errorMessage", "fullWidth": true}],
+            [{"name": "timings", "fullWidth": true}],
+            [{"name": "redirectChain", "fullWidth": true}],
+            [{"name": "cookies", "fullWidth": true}],
+            [{"name": "verboseLog", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Tests",
+        "rows": [
+            [{"name": "assertionsPassed"}, {"name": "assertionsFailed"}],
+            [{"name": "assertionResult", "fullWidth": true}],
+            [{"name": "extractedVariables", "fullWidth": true}],
+            [{"name": "isMonitorRun"}, false]
+        ]
+    }
+]

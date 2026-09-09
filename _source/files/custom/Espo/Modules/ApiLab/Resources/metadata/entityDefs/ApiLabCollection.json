@@ -1,0 +1,129 @@
+{
+    "fields": {
+        "name": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 200
+        },
+        "description": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true
+        },
+        "baseUrl": {
+            "type": "varchar",
+            "maxLength": 500,
+            "tooltip": true
+        },
+        "headers": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "params": {
+            "type": "text",
+            "rows": 3,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "authType": {
+            "type": "enum",
+            "options": [
+                "none",
+                "basic",
+                "bearer",
+                "apiKey",
+                "customHeader",
+                "jwtBearer",
+                "oauth1",
+                "oauth2",
+                "awsSigV4",
+                "digest",
+                "ntlm",
+                "espoApiKey",
+                "espoHmac"
+            ],
+            "default": "none",
+            "required": true
+        },
+        "auth": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "settings": {
+            "type": "text",
+            "rows": 6,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "variables": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "docs": {
+            "type": "text",
+            "rows": 8,
+            "displayRawText": true
+        },
+        "order": {
+            "type": "int",
+            "default": 0,
+            "min": 0,
+            "max": 1000000
+        },
+        "createdAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "modifiedAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "createdBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        },
+        "modifiedBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        }
+    },
+    "links": {
+        "requests": {
+            "type": "hasMany",
+            "entity": "ApiLabRequest",
+            "foreign": "apiCollection",
+            "audited": false
+        },
+        "conversations": {
+            "type": "hasMany",
+            "entity": "ApiLabConversation",
+            "foreign": "apiCollection",
+            "layoutRelationshipsDisabled": true
+        },
+        "createdBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "modifiedBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        }
+    },
+    "collection": {
+        "orderBy": "order",
+        "order": "asc",
+        "textFilterFields": [
+            "name",
+            "baseUrl",
+            "description"
+        ]
+    }
+}

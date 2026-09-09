@@ -1,0 +1,8 @@
+[
+    {"name": "name", "link": true, "width": 34},
+    {"name": "engine", "width": 9},
+    {"name": "statusCode", "width": 7},
+    {"name": "durationMs", "width": 8},
+    {"name": "responseSize", "width": 8},
+    {"name": "executedAt", "width": 14}
+]

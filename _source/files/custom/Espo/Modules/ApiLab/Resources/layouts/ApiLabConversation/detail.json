@@ -1,0 +1,19 @@
+[
+    {
+        "label": "Conversation",
+        "rows": [
+            [{"name": "name"}, {"name": "isPinned"}],
+            [{"name": "apiRequest"}, {"name": "apiCollection"}],
+            [{"name": "apiEnvironment"}, {"name": "exchangeCount"}],
+            [{"name": "notes", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Last exchange",
+        "rows": [
+            [{"name": "lastStatusCode"}, {"name": "lastOk"}],
+            [{"name": "lastDurationMs"}, {"name": "lastExecutedAt"}],
+            [{"name": "createdAt"}, {"name": "createdBy"}]
+        ]
+    }
+]

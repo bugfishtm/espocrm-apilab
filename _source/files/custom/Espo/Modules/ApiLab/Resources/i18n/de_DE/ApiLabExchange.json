@@ -1,0 +1,65 @@
+{
+    "fields": {
+        "name": "Name",
+        "apiConversation": "Verlauf",
+        "apiRequest": "Anfrage",
+        "sequence": "Position",
+        "engine": "Engine",
+        "protocol": "Protokoll",
+        "method": "Methode",
+        "url": "URL",
+        "requestHeaders": "Anfrage-Header",
+        "requestBody": "Anfrage-Body",
+        "requestSize": "Anfragegröße",
+        "statusCode": "Status",
+        "statusText": "Statustext",
+        "ok": "Erfolgreich",
+        "responseHeaders": "Antwort-Header",
+        "responseBody": "Antwort-Body",
+        "responseEncoding": "Body-Kodierung",
+        "responseTruncated": "Gekürzt",
+        "responseSize": "Antwortgröße",
+        "contentType": "Content-Type",
+        "durationMs": "Dauer (ms)",
+        "timings": "Zeiten",
+        "redirectChain": "Weiterleitungskette",
+        "cookies": "Cookies",
+        "verboseLog": "Transport-Log",
+        "errorMessage": "Fehler",
+        "assertionResult": "Prüfergebnisse",
+        "assertionsPassed": "Prüfungen bestanden",
+        "assertionsFailed": "Prüfungen fehlgeschlagen",
+        "extractedVariables": "Extrahierte Variablen",
+        "curlCommand": "curl-Befehl",
+        "isMonitorRun": "Überwachungslauf",
+        "executedAt": "Ausgeführt am",
+        "createdAt": "Erstellt am",
+        "createdBy": "Ausgeführt von"
+    },
+    "links": {
+        "apiConversation": "Verlauf",
+        "apiRequest": "Anfrage"
+    },
+    "options": {
+        "engine": {
+            "php": "PHP (Server)",
+            "javascript": "JavaScript (Browser)"
+        },
+        "protocol": {
+            "http": "HTTP",
+            "websocket": "WebSocket",
+            "sse": "Server-Sent Events"
+        },
+        "responseEncoding": {
+            "text": "Text",
+            "base64": "Base64"
+        }
+    },
+    "tooltips": {
+        "verboseLog": "Das libcurl-Transport-Log, aufgezeichnet wenn \"verbose\" für die Anfrage aktiv ist. Zeigt TLS-Handshake, ausgehandeltes Protokoll und den rohen Header-Austausch.",
+        "curlCommand": "Die Anfrage, wie sie tatsächlich gesendet wurde - nach Interpolation und Signatur. Zugangsdaten sind in der gespeicherten Kopie maskiert."
+    },
+    "labels": {
+        "Create ApiLabExchange": "Austausch erstellen"
+    }
+}

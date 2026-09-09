@@ -1,0 +1,117 @@
+{
+    "fields": {
+        "name": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 250
+        },
+        "apiRequest": {
+            "type": "link"
+        },
+        "apiCollection": {
+            "type": "link"
+        },
+        "apiEnvironment": {
+            "type": "link"
+        },
+        "notes": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true
+        },
+        "isPinned": {
+            "type": "bool",
+            "default": false
+        },
+        "exchangeCount": {
+            "type": "int",
+            "readOnly": true,
+            "default": 0,
+            "min": 0
+        },
+        "lastStatusCode": {
+            "type": "int",
+            "readOnly": true,
+            "min": 0,
+            "max": 1000
+        },
+        "lastOk": {
+            "type": "bool",
+            "readOnly": true,
+            "default": false
+        },
+        "lastDurationMs": {
+            "type": "int",
+            "readOnly": true,
+            "min": 0
+        },
+        "lastExecutedAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "createdAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "modifiedAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "createdBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        },
+        "modifiedBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        }
+    },
+    "links": {
+        "apiRequest": {
+            "type": "belongsTo",
+            "entity": "ApiLabRequest",
+            "foreign": "conversations"
+        },
+        "apiCollection": {
+            "type": "belongsTo",
+            "entity": "ApiLabCollection",
+            "foreign": "conversations"
+        },
+        "apiEnvironment": {
+            "type": "belongsTo",
+            "entity": "ApiLabEnvironment"
+        },
+        "exchanges": {
+            "type": "hasMany",
+            "entity": "ApiLabExchange",
+            "foreign": "apiConversation",
+            "audited": false
+        },
+        "createdBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "modifiedBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        }
+    },
+    "collection": {
+        "orderBy": "lastExecutedAt",
+        "order": "desc",
+        "textFilterFields": [
+            "name",
+            "notes"
+        ]
+    },
+    "indexes": {
+        "requestPinned": {
+            "columns": [
+                "apiRequestId",
+                "isPinned"
+            ]
+        }
+    }
+}

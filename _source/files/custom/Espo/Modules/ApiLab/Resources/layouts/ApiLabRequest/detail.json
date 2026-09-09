@@ -1,0 +1,76 @@
+[
+    {
+        "label": "Request",
+        "rows": [
+            [{"name": "name"}, {"name": "apiCollection"}],
+            [{"name": "method"}, {"name": "customMethod"}],
+            [{"name": "url", "fullWidth": true}],
+            [{"name": "engine"}, {"name": "protocol"}],
+            [{"name": "description", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Parameters",
+        "rows": [
+            [{"name": "params", "fullWidth": true}],
+            [{"name": "headers", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Body",
+        "rows": [
+            [{"name": "bodyType"}, {"name": "graphqlOperationName"}],
+            [{"name": "body", "fullWidth": true}],
+            [{"name": "formFields", "fullWidth": true}],
+            [{"name": "graphqlQuery", "fullWidth": true}],
+            [{"name": "graphqlVariables", "fullWidth": true}],
+            [{"name": "attachments", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Authorisation",
+        "rows": [
+            [{"name": "authType"}, false],
+            [{"name": "auth", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Transport",
+        "rows": [
+            [{"name": "settings", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Tests",
+        "rows": [
+            [{"name": "assertions", "fullWidth": true}],
+            [{"name": "extractors", "fullWidth": true}],
+            [{"name": "variables", "fullWidth": true}],
+            [{"name": "preRequestScript", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Monitor",
+        "rows": [
+            [{"name": "isMonitored"}, {"name": "monitorInterval"}],
+            [{"name": "monitorStatus"}, {"name": "monitorLastRunAt"}],
+            [{"name": "monitorRecipients", "fullWidth": true}]
+        ]
+    },
+    {
+        "label": "Notes",
+        "rows": [
+            [{"name": "docs", "fullWidth": true}],
+            [{"name": "tags"}, {"name": "order"}]
+        ]
+    },
+    {
+        "label": "Last run",
+        "rows": [
+            [{"name": "lastStatusCode"}, {"name": "lastDurationMs"}],
+            [{"name": "lastExecutedAt"}, false],
+            [{"name": "createdAt"}, {"name": "createdBy"}],
+            [{"name": "modifiedAt"}, {"name": "modifiedBy"}]
+        ]
+    }
+]

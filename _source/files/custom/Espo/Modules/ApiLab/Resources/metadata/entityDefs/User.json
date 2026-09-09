@@ -1,0 +1,12 @@
+{
+    "links": {
+        "apiLabMonitoredRequests": {
+            "type": "hasMany",
+            "entity": "ApiLabRequest",
+            "foreign": "monitorRecipients",
+            "relationName": "apiLabRequestMonitorRecipient",
+            "layoutRelationshipsDisabled": true,
+            "utility": true
+        }
+    }
+}

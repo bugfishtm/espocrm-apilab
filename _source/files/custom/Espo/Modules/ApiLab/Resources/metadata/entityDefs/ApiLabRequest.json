@@ -1,0 +1,360 @@
+{
+    "fields": {
+        "name": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 200
+        },
+        "description": {
+            "type": "text",
+            "rows": 3,
+            "displayRawText": true
+        },
+        "apiCollection": {
+            "type": "link"
+        },
+        "order": {
+            "type": "int",
+            "default": 0,
+            "min": 0,
+            "max": 1000000
+        },
+        "protocol": {
+            "type": "enum",
+            "options": [
+                "http",
+                "websocket",
+                "sse"
+            ],
+            "default": "http",
+            "required": true
+        },
+        "method": {
+            "type": "enum",
+            "options": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE",
+                "HEAD",
+                "OPTIONS",
+                "TRACE",
+                "PURGE",
+                "LINK",
+                "UNLINK",
+                "COPY",
+                "MOVE",
+                "LOCK",
+                "UNLOCK",
+                "MKCOL",
+                "PROPFIND",
+                "PROPPATCH",
+                "REPORT",
+                "SEARCH",
+                "CUSTOM"
+            ],
+            "default": "GET",
+            "required": true,
+            "style": {
+                "GET": "success",
+                "POST": "primary",
+                "PUT": "warning",
+                "PATCH": "warning",
+                "DELETE": "danger"
+            },
+            "displayAsLabel": true
+        },
+        "customMethod": {
+            "type": "varchar",
+            "maxLength": 32,
+            "tooltip": true
+        },
+        "url": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 1000
+        },
+        "engine": {
+            "type": "enum",
+            "options": [
+                "php",
+                "javascript"
+            ],
+            "default": "php",
+            "required": true,
+            "style": {
+                "php": "info",
+                "javascript": "warning"
+            },
+            "displayAsLabel": true
+        },
+        "params": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "headers": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "bodyType": {
+            "type": "enum",
+            "options": [
+                "none",
+                "json",
+                "text",
+                "xml",
+                "html",
+                "javascript",
+                "yaml",
+                "formUrlEncoded",
+                "multipartFormData",
+                "binary",
+                "graphql",
+                "raw"
+            ],
+            "default": "none",
+            "required": true
+        },
+        "body": {
+            "type": "text",
+            "rows": 10,
+            "displayRawText": true
+        },
+        "formFields": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "websocket": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "graphqlQuery": {
+            "type": "text",
+            "rows": 8,
+            "displayRawText": true
+        },
+        "graphqlVariables": {
+            "type": "text",
+            "rows": 5,
+            "displayRawText": true
+        },
+        "graphqlOperationName": {
+            "type": "varchar",
+            "maxLength": 100
+        },
+        "authType": {
+            "type": "enum",
+            "options": [
+                "inherit",
+                "none",
+                "basic",
+                "bearer",
+                "apiKey",
+                "customHeader",
+                "jwtBearer",
+                "oauth1",
+                "oauth2",
+                "awsSigV4",
+                "digest",
+                "ntlm",
+                "espoApiKey",
+                "espoHmac"
+            ],
+            "default": "inherit",
+            "required": true
+        },
+        "auth": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "settings": {
+            "type": "text",
+            "rows": 6,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "preRequestScript": {
+            "type": "text",
+            "rows": 8,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "assertions": {
+            "type": "text",
+            "rows": 5,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "extractors": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "variables": {
+            "type": "text",
+            "rows": 4,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "docs": {
+            "type": "text",
+            "rows": 8,
+            "displayRawText": true
+        },
+        "tags": {
+            "type": "array",
+            "displayAsList": true
+        },
+        "isMonitored": {
+            "type": "bool",
+            "default": false,
+            "tooltip": true
+        },
+        "monitorInterval": {
+            "type": "enum",
+            "options": [
+                "5",
+                "15",
+                "30",
+                "60",
+                "360",
+                "720",
+                "1440"
+            ],
+            "default": "60"
+        },
+        "monitorLastRunAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "monitorStatus": {
+            "type": "enum",
+            "options": [
+                "none",
+                "ok",
+                "failed"
+            ],
+            "default": "none",
+            "readOnly": true,
+            "style": {
+                "ok": "success",
+                "failed": "danger"
+            },
+            "displayAsLabel": true
+        },
+        "monitorRecipients": {
+            "type": "linkMultiple",
+            "tooltip": true
+        },
+        "lastStatusCode": {
+            "type": "int",
+            "readOnly": true,
+            "min": 0,
+            "max": 1000
+        },
+        "lastDurationMs": {
+            "type": "int",
+            "readOnly": true,
+            "min": 0
+        },
+        "lastExecutedAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "attachments": {
+            "type": "attachmentMultiple",
+            "tooltip": true
+        },
+        "createdAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "modifiedAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "createdBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        },
+        "modifiedBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        }
+    },
+    "links": {
+        "apiCollection": {
+            "type": "belongsTo",
+            "entity": "ApiLabCollection",
+            "foreign": "requests"
+        },
+        "conversations": {
+            "type": "hasMany",
+            "entity": "ApiLabConversation",
+            "foreign": "apiRequest"
+        },
+        "exchanges": {
+            "type": "hasMany",
+            "entity": "ApiLabExchange",
+            "foreign": "apiRequest"
+        },
+        "monitorRecipients": {
+            "type": "hasMany",
+            "entity": "User",
+            "relationName": "apiLabRequestMonitorRecipient",
+            "layoutRelationshipsDisabled": true,
+            "foreign": "apiLabMonitoredRequests"
+        },
+        "attachments": {
+            "type": "hasChildren",
+            "entity": "Attachment",
+            "foreign": "parent",
+            "layoutRelationshipsDisabled": true
+        },
+        "createdBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "modifiedBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        }
+    },
+    "collection": {
+        "orderBy": "order",
+        "order": "asc",
+        "textFilterFields": [
+            "name",
+            "url",
+            "description"
+        ]
+    },
+    "indexes": {
+        "collectionOrder": {
+            "columns": [
+                "apiCollectionId",
+                "order"
+            ]
+        },
+        "monitorLookup": {
+            "columns": [
+                "isMonitored",
+                "monitorLastRunAt"
+            ]
+        }
+    }
+}

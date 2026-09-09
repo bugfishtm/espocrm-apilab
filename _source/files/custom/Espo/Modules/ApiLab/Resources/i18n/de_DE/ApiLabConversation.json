@@ -1,0 +1,28 @@
+{
+    "fields": {
+        "name": "Name",
+        "apiRequest": "Anfrage",
+        "apiCollection": "Sammlung",
+        "apiEnvironment": "Umgebung",
+        "notes": "Notizen",
+        "isPinned": "Angeheftet",
+        "exchangeCount": "Austausche",
+        "lastStatusCode": "Letzter Status",
+        "lastOk": "Zuletzt erfolgreich",
+        "lastDurationMs": "Letzte Dauer (ms)",
+        "lastExecutedAt": "Zuletzt ausgeführt",
+        "createdAt": "Erstellt am",
+        "modifiedAt": "Geändert am",
+        "createdBy": "Erstellt von",
+        "modifiedBy": "Geändert von"
+    },
+    "links": {
+        "apiRequest": "Anfrage",
+        "apiCollection": "Sammlung",
+        "apiEnvironment": "Umgebung",
+        "exchanges": "Austausche"
+    },
+    "labels": {
+        "Create ApiLabConversation": "Verlauf erstellen"
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "fields": {
+        "name": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 200
+        },
+        "description": {
+            "type": "text",
+            "rows": 3,
+            "displayRawText": true
+        },
+        "variables": {
+            "type": "text",
+            "rows": 10,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "isDefault": {
+            "type": "bool",
+            "default": false,
+            "tooltip": true
+        },
+        "tokenCache": {
+            "type": "text",
+            "rows": 4,
+            "readOnly": true,
+            "displayRawText": true,
+            "tooltip": true
+        },
+        "order": {
+            "type": "int",
+            "default": 0,
+            "min": 0,
+            "max": 1000000
+        },
+        "createdAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "modifiedAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "createdBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        },
+        "modifiedBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        }
+    },
+    "links": {
+        "createdBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        },
+        "modifiedBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        }
+    },
+    "collection": {
+        "orderBy": "order",
+        "order": "asc",
+        "textFilterFields": [
+            "name",
+            "description"
+        ]
+    }
+}

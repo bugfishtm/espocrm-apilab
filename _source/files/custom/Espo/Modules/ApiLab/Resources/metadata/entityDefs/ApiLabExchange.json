@@ -1,0 +1,198 @@
+{
+    "fields": {
+        "name": {
+            "type": "varchar",
+            "required": true,
+            "maxLength": 250
+        },
+        "apiConversation": {
+            "type": "link",
+            "required": true
+        },
+        "apiRequest": {
+            "type": "link"
+        },
+        "sequence": {
+            "type": "int",
+            "default": 1,
+            "min": 0
+        },
+        "engine": {
+            "type": "enum",
+            "options": [
+                "php",
+                "javascript"
+            ],
+            "default": "php",
+            "style": {
+                "php": "info",
+                "javascript": "warning"
+            },
+            "displayAsLabel": true
+        },
+        "protocol": {
+            "type": "enum",
+            "options": [
+                "http",
+                "websocket",
+                "sse"
+            ],
+            "default": "http"
+        },
+        "method": {
+            "type": "varchar",
+            "maxLength": 32
+        },
+        "url": {
+            "type": "varchar",
+            "maxLength": 1000
+        },
+        "requestHeaders": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "requestBody": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "requestSize": {
+            "type": "int",
+            "min": 0
+        },
+        "statusCode": {
+            "type": "int",
+            "min": 0,
+            "max": 1000
+        },
+        "statusText": {
+            "type": "varchar",
+            "maxLength": 200
+        },
+        "ok": {
+            "type": "bool",
+            "default": false
+        },
+        "responseHeaders": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "responseBody": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "responseEncoding": {
+            "type": "enum",
+            "options": [
+                "text",
+                "base64"
+            ],
+            "default": "text"
+        },
+        "responseTruncated": {
+            "type": "bool",
+            "default": false
+        },
+        "responseSize": {
+            "type": "int",
+            "min": 0
+        },
+        "contentType": {
+            "type": "varchar",
+            "maxLength": 200
+        },
+        "durationMs": {
+            "type": "int",
+            "min": 0
+        },
+        "timings": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "redirectChain": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "cookies": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "verboseLog": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "errorMessage": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "assertionResult": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "assertionsPassed": {
+            "type": "int",
+            "default": 0,
+            "min": 0
+        },
+        "assertionsFailed": {
+            "type": "int",
+            "default": 0,
+            "min": 0
+        },
+        "extractedVariables": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "curlCommand": {
+            "type": "text",
+            "displayRawText": true
+        },
+        "isMonitorRun": {
+            "type": "bool",
+            "default": false
+        },
+        "executedAt": {
+            "type": "datetime"
+        },
+        "createdAt": {
+            "type": "datetime",
+            "readOnly": true
+        },
+        "createdBy": {
+            "type": "link",
+            "readOnly": true,
+            "view": "views/fields/user"
+        }
+    },
+    "links": {
+        "apiConversation": {
+            "type": "belongsTo",
+            "entity": "ApiLabConversation",
+            "foreign": "exchanges"
+        },
+        "apiRequest": {
+            "type": "belongsTo",
+            "entity": "ApiLabRequest",
+            "foreign": "exchanges"
+        },
+        "createdBy": {
+            "type": "belongsTo",
+            "entity": "User"
+        }
+    },
+    "collection": {
+        "orderBy": "sequence",
+        "order": "asc",
+        "textFilterFields": [
+            "name",
+            "url"
+        ]
+    },
+    "indexes": {
+        "conversationSequence": {
+            "columns": [
+                "apiConversationId",
+                "sequence"
+            ]
+        }
+    }
+}

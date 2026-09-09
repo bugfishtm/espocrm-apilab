@@ -1,0 +1,28 @@
+{
+    "fields": {
+        "name": "Name",
+        "apiRequest": "Request",
+        "apiCollection": "Collection",
+        "apiEnvironment": "Environment",
+        "notes": "Notes",
+        "isPinned": "Pinned",
+        "exchangeCount": "Exchanges",
+        "lastStatusCode": "Last status",
+        "lastOk": "Last succeeded",
+        "lastDurationMs": "Last duration (ms)",
+        "lastExecutedAt": "Last executed",
+        "createdAt": "Created at",
+        "modifiedAt": "Modified at",
+        "createdBy": "Created by",
+        "modifiedBy": "Modified by"
+    },
+    "links": {
+        "apiRequest": "Request",
+        "apiCollection": "Collection",
+        "apiEnvironment": "Environment",
+        "exchanges": "Exchanges"
+    },
+    "labels": {
+        "Create ApiLabConversation": "Create Conversation"
+    }
+}

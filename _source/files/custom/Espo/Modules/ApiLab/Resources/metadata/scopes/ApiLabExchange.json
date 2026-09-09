@@ -1,0 +1,14 @@
+{
+    "entity": true,
+    "layouts": true,
+    "tab": false,
+    "acl": true,
+    "aclPortal": false,
+    "customizable": true,
+    "importable": false,
+    "object": true,
+    "type": "Base",
+    "module": "ApiLab",
+    "stream": false,
+    "disabled": false
+}

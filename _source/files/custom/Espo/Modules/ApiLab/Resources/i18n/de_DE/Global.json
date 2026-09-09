@@ -1,0 +1,18 @@
+{
+    "scopeNames": {
+        "ApiLab": "API-Labor",
+        "ApiLabCollection": "API-Sammlung",
+        "ApiLabRequest": "API-Anfrage",
+        "ApiLabEnvironment": "API-Umgebung",
+        "ApiLabConversation": "API-Verlauf",
+        "ApiLabExchange": "API-Austausch"
+    },
+    "scopeNamesPlural": {
+        "ApiLab": "API-Labor",
+        "ApiLabCollection": "API-Sammlungen",
+        "ApiLabRequest": "API-Anfragen",
+        "ApiLabEnvironment": "API-Umgebungen",
+        "ApiLabConversation": "API-Verläufe",
+        "ApiLabExchange": "API-Austausche"
+    }
+}

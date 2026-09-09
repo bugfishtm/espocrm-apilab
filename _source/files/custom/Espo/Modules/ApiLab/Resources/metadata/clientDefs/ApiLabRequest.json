@@ -1,0 +1,25 @@
+{
+    "controller": "controllers/record",
+    "iconClass": "fas fa-paper-plane",
+    "color": "#4e9ad1",
+    "menu": {
+        "detail": {
+            "dropdown": [
+                {
+                    "label": "Open in Workbench",
+                    "name": "openInLab",
+                    "action": "openInLab",
+                    "acl": "read"
+                }
+            ]
+        }
+    },
+    "views": {
+        "detail": "api-lab:views/detail-open-in-lab"
+    },
+    "relationshipPanels": {
+        "conversations": {
+            "rowActionsView": "views/record/row-actions/relationship-view-and-unlink"
+        }
+    }
+}

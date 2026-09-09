@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "name": "Name",
+        "description": "Beschreibung",
+        "variables": "Variablen",
+        "isDefault": "Standard",
+        "tokenCache": "Token-Zwischenspeicher",
+        "order": "Reihenfolge",
+        "createdAt": "Erstellt am",
+        "modifiedAt": "Geändert am",
+        "createdBy": "Erstellt von",
+        "modifiedBy": "Geändert von"
+    },
+    "tooltips": {
+        "variables": "JSON-Liste aus {key, value, enabled, secret, description}. Als geheim markierte Werte werden in gespeicherten Verläufen maskiert.",
+        "isDefault": "Beim Öffnen der Werkbank vorausgewählt und von der Überwachung genutzt.",
+        "tokenCache": "Für diese Umgebung geholte OAuth-2.0-Tokens, nach Token-URL und Client abgelegt."
+    },
+    "labels": {
+        "Create ApiLabEnvironment": "Umgebung erstellen"
+    }
+}

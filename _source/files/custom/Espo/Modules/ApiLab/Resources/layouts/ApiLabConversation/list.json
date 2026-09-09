@@ -1,0 +1,8 @@
+[
+    {"name": "name", "link": true, "width": 32},
+    {"name": "apiRequest"},
+    {"name": "exchangeCount", "width": 8},
+    {"name": "lastStatusCode", "width": 8},
+    {"name": "lastExecutedAt", "width": 14},
+    {"name": "isPinned", "width": 6}
+]

@@ -1,0 +1,5 @@
+{
+    "controller": "api-lab:controllers/api-lab",
+    "iconClass": "fas fa-flask",
+    "color": "#7d6fc9"
+}

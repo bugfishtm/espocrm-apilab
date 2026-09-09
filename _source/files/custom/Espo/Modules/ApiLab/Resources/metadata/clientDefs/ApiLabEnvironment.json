@@ -1,0 +1,5 @@
+{
+    "controller": "controllers/record",
+    "iconClass": "fas fa-layer-group",
+    "color": "#4fb3ac"
+}

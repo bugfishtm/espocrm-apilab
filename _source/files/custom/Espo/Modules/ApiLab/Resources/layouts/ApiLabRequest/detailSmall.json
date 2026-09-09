@@ -1,0 +1,10 @@
+[
+    {
+        "rows": [
+            [{"name": "name"}, {"name": "apiCollection"}],
+            [{"name": "method"}, {"name": "engine"}],
+            [{"name": "url", "fullWidth": true}],
+            [{"name": "authType"}, {"name": "bodyType"}]
+        ]
+    }
+]

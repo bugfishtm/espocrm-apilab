@@ -1,0 +1,5 @@
+[
+    {"name": "name", "link": true},
+    {"name": "lastStatusCode", "width": 12},
+    {"name": "lastExecutedAt", "width": 25}
+]

@@ -1,0 +1,6 @@
+[
+    {"name": "name", "link": true, "width": 28},
+    {"name": "baseUrl"},
+    {"name": "authType", "width": 12},
+    {"name": "modifiedAt", "width": 14}
+]
